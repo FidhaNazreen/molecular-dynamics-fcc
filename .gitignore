@@ -1,0 +1,21 @@
+# Compiled binary
+md_fcc
+
+# Object files / build artifacts
+*.o
+*.out
+
+# Simulation output data (regenerate with `make run`)
+cord_init.txt
+cord_final.txt
+trajectory.xyz
+energy.txt
+vacf.txt
+top.txt
+rdf.txt
+
+# Generated figures
+*.png
+
+# macOS
+.DS_Store
